@@ -1,0 +1,9 @@
+pandas
+numpy
+plotly
+scipy
+statsmodels
+networkx
+matplotlib
+scikit-learn
+nbformat
